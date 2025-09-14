@@ -1,0 +1,17 @@
+# Ubuntu Image Fetcher
+
+A Python tool for mindfully collecting images from the web. Inspired by the Ubuntu philosophy, this script connects users to online resources while promoting respect, community, and sharing.  
+
+---
+
+## Features
+
+- Fetch images from a URL (single or multiple) using the `requests` library.  
+- Automatically creates a directory `Fetched_Images` to organize downloads.  
+- Extracts the filename from the URL or generates a default one if missing.  
+- Saves images in **binary mode** to ensure they remain intact.  
+- Handles HTTP errors and connection issues gracefully.  
+- Prevents overwriting duplicate images by appending a number suffix.  
+
+---
+
